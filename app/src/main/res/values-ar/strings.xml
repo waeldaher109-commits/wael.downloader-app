@@ -1,0 +1,206 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Wael Downloader</string>
+
+    <!-- shell -->
+    <string name="tab_home">الرئيسية</string>
+    <string name="tab_downloads">التحميلات</string>
+    <string name="tab_library">المكتبة</string>
+    <string name="settings">الإعدادات</string>
+    <string name="settings_sub">خصّص التطبيق كما تحب</string>
+    <string name="action_cancel">إلغاء</string>
+    <string name="action_open">فتح</string>
+    <string name="action_share">مشاركة</string>
+    <string name="action_delete">حذف</string>
+    <string name="action_paste">لصق</string>
+    <string name="action_retry">إعادة المحاولة</string>
+    <string name="action_back">رجوع</string>
+    <string name="action_pause">إيقاف مؤقت</string>
+    <string name="action_resume">استئناف</string>
+    <string name="action_copy_error">نسخ تفاصيل الخطأ</string>
+    <string name="copy_error_done">تم نسخ تفاصيل الخطأ</string>
+    <string name="action_clear_finished">مسح المكتمل</string>
+    <string name="action_clear_history">مسح السجل</string>
+    <string name="engine_ready">المحرك جاهز</string>
+    <string name="engine_not_ready">المحرك غير جاهز</string>
+    <string name="engine_preparing">جاري التجهيز…</string>
+
+    <!-- home -->
+    <string name="home_tagline">يوتيوب · إنستغرام · تيك توك · فيسبوك · ساوندكلاود وأكثر من 1000 موقع.\nاختر الصيغة والجودة، ونحن نتولّى الباقي.</string>
+    <string name="hero_bold_1">نزّل</string>
+    <string name="hero_rest_1"> كل شيء\n</string>
+    <string name="hero_bold_2">بجودة</string>
+    <string name="hero_rest_2"> تختارها أنت</string>
+    <string name="home_engine_preparing">جاري تجهيز محرك التحميل…</string>
+    <string name="home_link_hint">الصق رابط الفيديو أو الأغنية…</string>
+    <string name="home_analyze">تحليل الرابط</string>
+    <string name="home_analyzing">جاري التحليل…</string>
+    <string name="download_direct">تحميل مباشر</string>
+    <string name="analyzing_hint">نجلب التفاصيل والحجم. يمكنك بدء التحميل الآن بدون انتظار.</string>
+    <string name="home_analyze_failed">تعذّر تحليل هذا الرابط</string>
+    <string name="kind_video">فيديو · MP4</string>
+    <string name="kind_audio">صوت · MP3</string>
+    <string name="quality_video_title">جودة الفيديو</string>
+    <string name="quality_audio_title">جودة الصوت</string>
+    <string name="quality_best">الأفضل</string>
+    <string name="download_video">تحميل الفيديو</string>
+    <string name="download_audio">تحميل الأغنية</string>
+    <string name="feature_quality">جودة أصلية</string>
+    <string name="feature_watermark">بدون علامة مائية</string>
+    <string name="feature_sites">أكثر من 1000 موقع</string>
+    <string name="share_hint">نصيحة: من أي تطبيق اضغط «مشاركة» ثم اختر Wael Downloader — سيُفتح الرابط جاهزًا للتحميل.</string>
+
+    <!-- downloads -->
+    <string name="downloads_title">التحميلات</string>
+    <string name="downloads_active">%1$d قيد التنفيذ الآن</string>
+    <string name="downloads_completed_count">%1$d ملف مكتمل</string>
+    <string name="downloads_idle">لا يوجد تحميل نشط</string>
+    <string name="empty_downloads_title">لا توجد تحميلات بعد</string>
+    <string name="empty_downloads_sub">الصق رابطًا في الشاشة الرئيسية وابدأ أول تحميل — ستجده هنا مع شريط التقدّم.</string>
+    <string name="status_queued">في الانتظار…</string>
+    <string name="status_preparing">جاري تجهيز الملف…</string>
+    <string name="status_downloading">جاري التنزيل · %1$s</string>
+    <string name="status_processing">جاري الدمج والمعالجة…</string>
+    <string name="status_completed">مكتمل · %1$s</string>
+    <string name="status_failed">فشل التحميل</string>
+    <string name="status_canceled">أُلغي التحميل</string>
+    <string name="status_paused">متوقف مؤقتًا — اضغط استئناف للمتابعة</string>
+    <string name="size_progress">%1$s / %2$s</string>
+    <string name="size_approx">≈ %1$s</string>
+    <string name="size_duration">%1$s · %2$s</string>
+    <string name="notif_waiting_count">%1$d في الانتظار</string>
+
+    <!-- library -->
+    <string name="library_title">المكتبة</string>
+    <string name="library_sub_empty">ملفاتك المحمّلة ستظهر هنا</string>
+    <string name="library_sub_count">%1$d ملف على جهازك</string>
+    <string name="empty_library_title">المكتبة فارغة</string>
+    <string name="empty_library_sub">كل ما تحمّله يُحفظ في مجلد Nova داخل الموسيقى والفيديو، مع سجل هنا.</string>
+    <string name="open_failed">لا يوجد تطبيق مناسب لفتح هذا الملف</string>
+    <string name="share_failed">تعذّرت مشاركة الملف</string>
+    <string name="share_file_title">مشاركة الملف</string>
+
+    <!-- settings -->
+    <string name="engine_title">محرك التحميل</string>
+    <string name="engine_status_ready">جاهز · yt-dlp %1$s</string>
+    <string name="engine_status_failed">غير جاهز: %1$s</string>
+    <string name="engine_updating">جاري التحديث…</string>
+    <string name="engine_update">تحديث المحرك</string>
+    <string name="engine_reinit">إعادة التهيئة</string>
+    <string name="ffmpeg_title">أدوات ffmpeg</string>
+    <string name="ffmpeg_ready">جاهزة · %1$s</string>
+    <string name="ffmpeg_not_ready">غير جاهزة: %1$s</string>
+    <string name="ffmpeg_unknown">سبب غير معروف</string>
+    <string name="ffmpeg_checking">جارٍ الفحص…</string>
+    <string name="ffmpeg_check">فحص</string>
+    <string name="engine_init_failed">تعذّر تجهيز المحرك</string>
+    <string name="language_title">اللغة</string>
+    <string name="language_sub">لغة عرض التطبيق</string>
+    <string name="language_arabic">العربية</string>
+    <string name="language_english">English</string>
+    <string name="default_video_quality">الجودة الافتراضية للفيديو</string>
+    <string name="default_audio_quality">الجودة الافتراضية للصوت</string>
+    <string name="notifications_title">إشعارات التحميل</string>
+    <string name="notifications_sub">إشعار عند اكتمال كل ملف</string>
+    <string name="storage_title">مكان الملفات</string>
+    <string name="storage_sub">الصوت: Music/Nova\nالفيديو: Movies/Nova</string>
+    <string name="storage_note">الملفات تظهر مباشرة في تطبيقات الموسيقى والاستوديو، ويمكنك فتحها أو مشاركتها من تبويب المكتبة.</string>
+    <string name="about_title">عن التطبيق</string>
+    <string name="about_sub">الإصدار %1$s · يعمل بمحرك yt-dlp مفتوح المصدر</string>
+    <string name="about_legal">حمّل فقط المحتوى الذي تملكه أو لديك إذن بتحميله، واحترم شروط استخدام المواقع وحقوق أصحاب المحتوى.</string>
+
+    <!-- update -->
+    <string name="update_title">تحديث متاح %1$s</string>
+    <string name="update_sub">نسخة جديدة من التطبيق جاهزة — نزّلها الآن لتحصل على آخر التصليحات</string>
+    <string name="update_now">تحديث الآن</string>
+    <string name="update_later">لاحقًا</string>
+    <string name="update_check">تحقّق من التحديثات</string>
+    <string name="update_checking">جاري التحقق…</string>
+    <string name="update_none">أنت على أحدث إصدار</string>
+    <string name="update_found">يتوفر إصدار %1$s — نزّله من الإعدادات</string>
+    <string name="update_settings_title">تحديث التطبيق</string>
+    <string name="update_settings_sub">الإصدار الحالي %1$s</string>
+
+    <!-- subtitles / translation -->
+    <string name="subtitle_title">الترجمة والترجمة التلقائية</string>
+    <string name="subtitle_off">بدون</string>
+    <string name="subtitle_hint">يضمّن ترجمات مترجمة داخل الفيديو عند توفّرها (يتطلب ffmpeg)</string>
+
+    <!-- convert -->
+    <string name="action_extract_mp3">استخراج MP3</string>
+    <string name="convert_started">جاري تحويل الملف إلى MP3…</string>
+    <string name="convert_done">تم حفظ ملف MP3 في المكتبة</string>
+    <string name="convert_failed">فشل التحويل: %1$s</string>
+    <string name="convert_failed_generic">فشل التحويل</string>
+    <string name="convert_no_ffmpeg">ffmpeg غير متوفر على هذا الجهاز</string>
+    <string name="convert_open_failed">تعذّرت قراءة الملف المحدد</string>
+    <string name="convert_default_name">صوت محوّل</string>
+    <string name="convert_pick_title">تحويل فيديو إلى MP3</string>
+    <string name="convert_pick_sub">اختر فيديو من جهازك لاستخراج الصوت منه كملف MP3</string>
+    <string name="convert_pick_action">اختيار فيديو</string>
+
+    <!-- notifications -->
+    <string name="channel_progress">التحميلات</string>
+    <string name="channel_done">اكتمال التحميل</string>
+    <string name="notif_cancel">إلغاء</string>
+    <string name="notif_preparing">جاري التجهيز…</string>
+    <string name="notif_processing">جاري المعالجة والدمج…</string>
+    <string name="notif_paused">متوقف مؤقتًا</string>
+    <string name="notif_pause">إيقاف مؤقت</string>
+    <string name="notif_queued">في الانتظار…</string>
+    <string name="notif_done_title">تم التحميل بنجاح</string>
+    <string name="notif_done_short">تم</string>
+
+    <!-- messages -->
+    <string name="msg_added">أُضيف إلى قائمة التحميل</string>
+    <string name="msg_removed">حُذف من المكتبة</string>
+    <string name="msg_history_cleared">تم مسح سجل المكتبة</string>
+    <string name="msg_downloaded">تم تحميل: %1$s</string>
+    <string name="msg_download_failed">فشل تحميل: %1$s</string>
+    <string name="msg_canceled">تم إلغاء التحميل</string>
+    <string name="msg_paused">تم الإيقاف المؤقت</string>
+    <string name="msg_resumed">تم استئناف التحميل</string>
+    <string name="engine_update_done">تم تحديث المحرك%1$s</string>
+    <string name="engine_update_current">المحرك محدّث بالفعل%1$s</string>
+    <string name="engine_update_failed">تعذّر التحديث: %1$s</string>
+    <string name="engine_update_network">تعذّر الوصول إلى خادم التحديث. المحرك المدمج يعمل، تحقّق من الاتصال أو جرّب لاحقًا</string>
+
+    <!-- errors -->
+    <string name="error_invalid_url">أدخل رابطًا صحيحًا يبدأ بـ http أو https</string>
+    <string name="error_engine_pending">المحرك غير جاهز بعد، انتظر لحظة ثم حاول مجددًا</string>
+    <string name="error_engine_start">تعذّر تشغيل محرك التحميل، أعد تشغيل التطبيق</string>
+    <string name="error_service_start">تعذّر تشغيل خدمة التحميل</string>
+    <string name="error_no_file">لم يُنتج المحرك أي ملف</string>
+    <string name="title_fallback">تحميل من %1$s</string>
+    <string name="err_unsupported">هذا الرابط غير مدعوم</string>
+    <string name="err_unavailable">المحتوى غير متاح</string>
+    <string name="err_private">المحتوى خاص ولا يمكن تحميله</string>
+    <string name="err_bot_check">الموقع يطلب تحققًا بشريًا — حدّث المحرك من الإعدادات ثم أعد المحاولة</string>
+    <string name="err_403">المزوّد رفض الطلب (403) — أعد المحاولة، وإن تكرّر حدّث المحرك من الإعدادات</string>
+    <string name="err_404">الرابط غير موجود (404)</string>
+    <string name="err_no_space">لا توجد مساحة كافية في الجهاز</string>
+    <string name="err_generic">فشل التحميل، حاول مرة أخرى</string>
+
+    <!-- formatters -->
+    <string name="time_now">الآن</string>
+    <string name="time_minutes">منذ %1$d دقيقة</string>
+    <string name="time_hours">منذ %1$d ساعة</string>
+    <string name="time_yesterday">أمس</string>
+    <string name="time_days">منذ %1$d يوم</string>
+    <string name="time_months">منذ %1$d شهر</string>
+    <string name="eta_min_sec">متبقي %1$d د %2$d ث</string>
+    <string name="eta_sec">متبقي %1$d ث</string>
+    <string name="unit_b">بايت</string>
+    <string name="unit_kb">ك.ب</string>
+    <string name="unit_mb">م.ب</string>
+    <string name="unit_gb">ج.ب</string>
+    <string name="update_downloading">جارٍ تنزيل التحديث…</string>
+    <string name="update_install_failed">تعذّر تنزيل التحديث. سنفتح صفحة التحميل…</string>
+    <string name="update_allow_install">اسمح لـ «Wael Downloader» بتثبيت التطبيقات ثم اضغط «تحديث الآن» مرة أخرى، وستُثبَّت النسخة الجديدة فوق القديمة.</string>
+    <string name="subtitle_needs_ffmpeg">الترجمة تحتاج ffmpeg وهو لا يعمل على هذا الجهاز. أعد تثبيت التطبيق ثم حاول.</string>
+    <string name="subtitle_skipped">جارٍ تنزيل الفيديو بدون ترجمة (أدوات ffmpeg غير جاهزة على هذا الجهاز)</string>
+    <string name="subtitle_not_found">لا توجد ترجمة متاحة بلغة %1$s لهذا الفيديو — حُفظ الفيديو بدون ترجمة</string>
+    <string name="subtitle_failed_video_saved">تعذّر دمج الترجمة — حُفظ الفيديو كاملًا بدون ترجمة</string>
+    <string name="subtitle_added">تم دمج الترجمة داخل الفيديو</string>
+    <string name="update_installing">جارٍ تجهيز التثبيت…</string>
+</resources>

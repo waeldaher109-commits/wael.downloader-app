@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- هالة دائرية ناعمة -->
+    <path
+        android:pathData="M54,25 a29,29 0 1,0 0,58 a29,29 0 1,0 0,-58"
+        android:strokeColor="#33FFFFFF"
+        android:strokeWidth="2.2" />
+
+    <!-- السهم -->
+    <path
+        android:pathData="M54,37 L54,63"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeLineCap="round"
+        android:strokeWidth="7.2" />
+    <path
+        android:pathData="M42,53 L54,65.5 L66,53"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeWidth="7.2" />
+
+    <!-- القاعدة -->
+    <path
+        android:pathData="M38,76.5 L70,76.5"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeLineCap="round"
+        android:strokeWidth="7.2" />
+</vector>
