@@ -1,4 +1,4 @@
-name: Build APK
+name: wael.downloader-APK
 on: [push, workflow_dispatch]
 jobs:
   build:
